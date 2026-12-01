@@ -64,4 +64,154 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Sayari Labs is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio) and added to the network as a stub for full-pipeline profiling.
+Sayari Labs provides sovereign AI-driven risk intelligence solutions, aggregating global corporate data, ownership structures, and compliance information to help organizations assess financial crime, forced labor, sanctions, and supply chain risks. Their platform offers searchable databases, analytics, and APIs that enable automated due‑diligence, KYC, and ESG monitoring for governments, enterprises, and NGOs.
+
+**Areas:** Company · Risk Intelligence · Data Analytics · Compliance · ESG
+
+## Sayari Labs on APIs.io
+
+Everything profiled for Sayari Labs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sayari-labs/](https://apis.io/providers/sayari-labs/)** — or go straight to one of the APIs or properties below.
+
+### APIs (21)
+
+- [Sayari Labs Attributes API](https://apis.io/apis/sayari-labs/sayari-labs-attributes-api/) — The attributes API from Sayari Labs, for attributes.
+- [Sayari Labs Auth API](https://apis.io/apis/sayari-labs/sayari-labs-auth-api/) — The auth API from Sayari Labs, for auth.
+- [Sayari Labs Entity API](https://apis.io/apis/sayari-labs/sayari-labs-entity-api/) — The entity API from Sayari Labs, for entity.
+- [Sayari Labs Info API](https://apis.io/apis/sayari-labs/sayari-labs-info-api/) — The info API from Sayari Labs, for info.
+- [Sayari Labs Metadata API](https://apis.io/apis/sayari-labs/sayari-labs-metadata-api/) — The metadata API from Sayari Labs, for metadata.
+- [Sayari Labs Negative News API](https://apis.io/apis/sayari-labs/sayari-labs-negative-news-api/) — The negative_news API from Sayari Labs, for negative_news.
+- [Sayari Labs Notifications API](https://apis.io/apis/sayari-labs/sayari-labs-notifications-api/) — The notifications API from Sayari Labs, for notifications.
+- [Sayari Labs Ontology API](https://apis.io/apis/sayari-labs/sayari-labs-ontology-api/) — The ontology API from Sayari Labs, for ontology.
+- [Sayari Labs Project API](https://apis.io/apis/sayari-labs/sayari-labs-project-api/) — The project API from Sayari Labs, for project.
+- [Sayari Labs Project Entity API](https://apis.io/apis/sayari-labs/sayari-labs-project-entity-api/) — The project_entity API from Sayari Labs, for project_entity.
+- [Sayari Labs Project Entity Attributes API](https://apis.io/apis/sayari-labs/sayari-labs-project-entity-attributes-api/) — The project_entity_attributes API from Sayari Labs, for project_entity_attributes.
+- [Sayari Labs Project Entity Supply Chain Snapshots API](https://apis.io/apis/sayari-labs/sayari-labs-project-entity-supply-chain-snapshots-api/) — The project_entity_supply_chain_snapshots API from Sayari Labs, for project_entity_supply_chain_snapshots.
+- [Sayari Labs Record API](https://apis.io/apis/sayari-labs/sayari-labs-record-api/) — The record API from Sayari Labs, for record.
+- [Sayari Labs Resolution API](https://apis.io/apis/sayari-labs/sayari-labs-resolution-api/) — The resolution API from Sayari Labs, for resolution.
+- [Sayari Labs Resource API](https://apis.io/apis/sayari-labs/sayari-labs-resource-api/) — The resource API from Sayari Labs, for resource.
+- [Sayari Labs Screen API](https://apis.io/apis/sayari-labs/sayari-labs-screen-api/) — The screen API from Sayari Labs, for screen.
+- [Sayari Labs Screen By Name API](https://apis.io/apis/sayari-labs/sayari-labs-screen-by-name-api/) — The screen_by_name API from Sayari Labs, for screen_by_name.
+- [Sayari Labs Search API](https://apis.io/apis/sayari-labs/sayari-labs-search-api/) — The search API from Sayari Labs, for search.
+- [Sayari Labs Supply Chain API](https://apis.io/apis/sayari-labs/sayari-labs-supply-chain-api/) — The supply_chain API from Sayari Labs, for supply_chain.
+- [Sayari Labs Trade API](https://apis.io/apis/sayari-labs/sayari-labs-trade-api/) — The trade API from Sayari Labs, for trade.
+- [Sayari Labs Traversal API](https://apis.io/apis/sayari-labs/sayari-labs-traversal-api/) — The traversal API from Sayari Labs, for traversal.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Sayari Labs Agentic Access](https://apis.io/agentic-access/sayari-labs/sayari-labs-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [EntitySummaryResponse](https://apis.io/schemas/sayari-labs/sayari-labs-entity-entity-summary-response/)
+- [GetEntityResponse](https://apis.io/schemas/sayari-labs/sayari-labs-entity-get-entity-response/)
+- [GetRecordResponse](https://apis.io/schemas/sayari-labs/sayari-labs-record-get-record-response/)
+- [ResolutionBody](https://apis.io/schemas/sayari-labs/sayari-labs-resolution-resolution-body/)
+- [FilterList](https://apis.io/schemas/sayari-labs/sayari-labs-search-filter-list/)
+- [TradeFilterList](https://apis.io/schemas/sayari-labs/sayari-labs-trade-trade-filter-list/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sayari Labs Context](https://apis.io/jsonld/sayari-labs/sayari-labs-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Sayari Labs API Rules](https://apis.io/rules/sayari-labs/sayari-labs-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Sayari Labs Authentication](https://apis.io/security/sayari-labs/sayari-labs-authentication/)
+- [Sayari Labs Domain Security](https://apis.io/security/sayari-labs/sayari-labs-domain-security/)
+- [Sayari Labs Trust Center](https://apis.io/security/sayari-labs/sayari-labs-trust-center/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Sayari Labs Rate Limits](https://apis.io/rate-limits/sayari-labs/sayari-labs-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://sayari.com)
+- [Documentation](https://documentation.sayari.com/)
+- [Getting started](https://documentation.sayari.com/api/guides/getting-started)
+- [API reference](https://documentation.sayari.com/llms.txt)
+- [Blog](https://sayari.com/resources/blog)
+- [Compliance](https://sayari.com/trust/)
+- [Terms of service](https://sayari.com/terms/)
+- [Privacy policy](https://sayari.com/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 57.6** — strong · rubric 0.30.0 · scored 2026-11-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.3 |
+| Contract quality | 68.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 31.4 |
+| Developer ergonomics | 56.4 |
+| Access clarity | 29.8 |
+
+**Agent readiness 38.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 23.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sayari-labs/](https://apis.io/providers/sayari-labs/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Sayari Labs: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sayari-labs/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
